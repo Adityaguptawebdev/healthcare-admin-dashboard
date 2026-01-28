@@ -5,7 +5,7 @@ The application focuses on clean UI, proper state management, authentication,
 and a scalable frontend architecture using modern React tooling.
 
 🔗 **Live Demo**  
-https://healthcare-admin-dashboard-phi.vercel.app/login
+https://healthcare-admin-dashboard-phi.vercel.app/
 
 
 
